@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文格式检测与审计"
+  short_description: "按模板与标准检测论文格式，分级定位问题并生成完整报告"
+  default_prompt: "使用 $thesis-format-audit 检测我上传的论文格式，并按严重度、检测维度和结构位置生成可复核报告。"
